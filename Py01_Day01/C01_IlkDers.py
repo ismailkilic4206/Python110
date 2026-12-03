@@ -1,4 +1,4 @@
-print("Merhaba Dunya")   #print hazir fonksiyonu cikti almamis icin kullanilir
+print("Merhaba Dunya")   # print hazir fonksiyonu cikti almamis icin kullanilir
 print("  Ilk Dersimiz   ... !#¤%&/()=?`=´´ ")  #cift tirnak arasina yazilanlarin ciktisini verir
 
 # (Diyez, hashtag, sharp, kare) tek satirlik aciklama icin kullanilir
